@@ -1,1 +1,9 @@
-Welcome to the umbrella-client wiki!
+# 그날의 날씨를 확인하세요. 우산 챙겨!
+
+<img style="width:80%;margin:35px 0" src="./img/logo.png">
+
+## 몇 줄 소개 📝
+
+> 우산 챙겨는 사용자의 일정에 대한 날씨 정보를 제공하고 관리할 수 있게 도와주는 애플리케이션 입니다.
+>
+> 또한 친구와의 일정 공유를 통해 약속을 잡아보세요 😆 🤝
